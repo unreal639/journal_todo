@@ -30,5 +30,6 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: JournalTodo-portable-x64
-          path: packages/desktop/src-tauri/target/release/*.exe
+          name: JournalTodo-portable-x64-debug
+          path: packages/desktop/src-tauri/target/debug/*.exe
+          if-no-files-found: error
